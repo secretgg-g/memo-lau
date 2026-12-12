@@ -1,4 +1,3 @@
-local code = [==[
 -- ============================================================================
 -- AUTO DEVICE SPOOFER & ADONIS BYPASS
 -- ============================================================================
@@ -505,7 +504,7 @@ local function MonitorTarget(targetPlayer)
         while MainFrame.Visible == false do
             task.wait(0.5)
             if not targetPlayer or not targetPlayer.Character or not targetPlayer.Character:FindFirstChild("Humanoid") or targetPlayer.Character.Humanoid.Health <= 0 then
-                                if MainFrame.Visible == false then
+                if MainFrame.Visible == false then
                     ShowMenu()
                     if tpKillConnection then tpKillConnection:Disconnect() end
                 end
@@ -570,6 +569,7 @@ TPBtn.MouseButton1Click:Connect(function()
         end)
     end
 end)
+
 -- ============================================================================
 -- FLY LOGIC
 -- ============================================================================
@@ -630,14 +630,6 @@ FlyBtn.MouseButton1Click:Connect(function()
     FlyConfig.Enabled = not FlyConfig.Enabled
     UpdateFlyState()
 end)
-
-SABtn.MouseButton1Click:Connect(function()
-    Config.Silent.Enabled = not Config.Silent.Enabled
-    Config.Silent.Targetting = Config.Silent.Enabled
-    SABtn.Text = Config.Silent.Enabled and "SILENT AIM: ON" or "SILENT AIM: OFF"
-    SABtn.BackgroundColor3 = Config.Silent.Enabled and Color3.fromRGB(20, 80, 40) or Color3.fromRGB(50, 20, 20)
-end)
-
 -- ============================================================================
 -- GODMODE LOGIC
 -- ============================================================================
@@ -816,4 +808,10 @@ Workspace:GetPropertyChangedSignal("CurrentCamera"):Connect(function()
 end)
 
 print("[MEMO] Loaded. Tanginamo.")
-        
+
+SABtn.MouseButton1Click:Connect(function()
+    Config.Silent.Enabled = not Config.Silent.Enabled
+    Config.Silent.Targetting = Config.Silent.Enabled
+    SABtn.Text = Config.Silent.Enabled and "SILENT AIM: ON" or "SILENT AIM: OFF"
+    SABtn.BackgroundColor3 = Config.Silent.Enabled and Color3.fromRGB(20, 80, 40) or Color3.fromRGB(50, 20, 20)
+end)
