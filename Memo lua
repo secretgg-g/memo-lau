@@ -1,1 +1,819 @@
---[[ generated @ discord.gg/25ms ]]return loadstring(buffer.tostring(game:GetService'EncodingService':DecompressBuffer(buffer.fromstring(base64.decode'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
+local code = [==[
+-- ============================================================================
+-- AUTO DEVICE SPOOFER & ADONIS BYPASS
+-- ============================================================================
+pcall(function()
+    loadstring(game:HttpGet('https://raw.githubusercontent.com/lovsirs/lovsirs5/refs/heads/main/AdonisBypass'))()
+end)
+task.wait(1)
+
+local DEVICE = "Computer"
+local rs = game:GetService("ReplicatedStorage")
+local remote = rs:WaitForChild("PVP_DeviceReport", 15)
+
+if remote then
+    local old
+    old = hookmetamethod(game, "__namecall", newcclosure(function(self, ...)
+        if self == remote and getnamecallmethod() == "FireServer" and not checkcaller() then
+            return old(self, DEVICE)
+        end
+        return old(self, ...)
+    end))
+
+    remote:FireServer(DEVICE)
+    print("[MEMO] Device = " .. DEVICE)
+else
+    warn("[MEMO] Tanginamo, walang PVP_DeviceReport. Bobo.")
+end
+
+-- ============================================================================
+-- AUTO QUIT ADMIN
+-- ============================================================================
+local chicken = {
+    "DEVraqtal", "xzxnxnx", "StyxKiller_123", "wyattsdds", "beldeyr", "xvxwxvw",
+    "kiezxcc", "notcho_08", "kyosi101", "gfghghcug4566", "Y40MINGZ", "wvaisgksv",
+    "aiko_14682", "ncsha90",
+}
+local soup = game:GetService("Players")
+local pizza = soup.LocalPlayer
+
+local function isAdmin(name)
+    for _, fries in ipairs(chicken) do
+        if string.lower(fries) == string.lower(name) then
+            return true
+        end
+    end
+    return false
+end
+
+local function checkAdmin(plr, already)
+    if plr ~= pizza and isAdmin(plr.Name) then
+        warn((already and (plr.Name .. " is in the server") or (plr.Name .. " joins the server")))
+        game:Shutdown()
+    end
+end
+
+for _, waffle in ipairs(soup:GetPlayers()) do
+    checkAdmin(waffle, true)
+end
+
+soup.PlayerAdded:Connect(function(waffle)
+    checkAdmin(waffle, false)
+end)
+
+-- ============================================================================
+-- MEMO UI & FEATURES
+-- ============================================================================
+local Players = game:GetService("Players")
+local UserInputService = game:GetService("UserInputService")
+local RunService = game:GetService("RunService")
+local Workspace = game:GetService("Workspace")
+
+local connections = {}
+local function trackConnection(connection)
+	table.insert(connections, connection)
+	return connection
+end
+
+if LPH_OBFUSCATED == nil then
+	local assert = assert
+	local type = type
+	local setfenv = setfenv
+	local _g = getfenv and getfenv(0) or _G
+
+	local function _passnum(v) return v == nil and 0 or v end
+	local function _passstr(v) return v == nil and "" or v end
+	local function _passfunc(f) return f end
+
+	rawset(_g, "LPH_ENCNUM", _passnum)
+	rawset(_g, "LPH_NUMENC", _passnum)
+	rawset(_g, "LPH_ENCSTR", _passstr)
+	rawset(_g, "LPH_STRENC", _passstr)
+	rawset(_g, "LPH_ENCFUNC", _passfunc)
+	rawset(_g, "LPH_FUNCENC", _passfunc)
+	rawset(_g, "LPH_JIT", _passfunc)
+	rawset(_g, "LPH_JIT_MAX", _passfunc)
+	rawset(_g, "LPH_NO_VIRTUALIZE", _passfunc)
+	rawset(_g, "LPH_NO_UPVALUES", _passfunc)
+	rawset(_g, "LPH_CRASH", function() game:Shutdown() while true do end end)
+end
+
+local Game_Name = (game.PlaceId == 4991214437 and "Town") or (game.PlaceId == 18642421777 and "The Bronx") or (game.PlaceId == 16472538603 and "The Bronx") or (game.PlaceId == 13643807539 and "South Bronx") or (game.PlaceId == 93612682780562 and "South Bronx") or (game.PlaceId == 14413475235 and "South Bronx") or (game.PlaceId == 104715542330896 and "BlockSpin") or (game.PlaceId == 71600459831333 and "Street Life") or "Universal"
+
+local Solara = false
+
+pcall(function()
+	if type(getexecutorname) ~= "function" and type(identifyexecutor) == "function" then getexecutorname = identifyexecutor end
+	if type(getexecutorname) == "function" then
+		local name = tostring(getexecutorname())
+		Solara = string.match(name, "Solara") == "Solara" or string.match(name, "Xeno") == "Xeno"
+	end
+end)
+
+local LocalPlayer = Players.LocalPlayer
+local Camera = Workspace.CurrentCamera
+local mathrandom = math.random
+
+trackConnection(Workspace:GetPropertyChangedSignal("CurrentCamera"):Connect(function()
+	Camera = Workspace.CurrentCamera
+end))
+
+local Config = {
+	Game = {
+		Ray_Systems = (Game_Name == "Road To Riches" and { "Raycast" }) or (Game_Name == "BlockSpin" and { "Raycast" }) or (Game_Name == "Town" and { "Raycast" }) or (Game_Name == "Universal" and { "Raycast", "FindPartOnRay", "FindPartOnRayWithWhitelist" }) or (Game_Name == "The Bronx" and { "FindPartOnRay" }) or (Game_Name == "South Bronx" and { "Raycast" }) or (Game_Name == "Street Life" and { "Raycast" }) or (Game_Name == "Criminality" and { "Raycast" }) or {},
+	},
+	Silent = {
+		["Enabled"] = false,
+		["Targetting"] = false,
+		["TargetPart"] = { "Head" },
+		["MaxDistance"] = (Game_Name == "South Bronx") and 300 or 1000,
+		["WallCheck"] = false,
+		["TeamCheck"] = true,
+		["WallBang"] = true,
+		["Priority"] = {},
+		["Whitelisted"] = {},
+		["UseFieldOfView"] = true,  
+		["Radius"] = 1000,
+		["HitChance"] = 100,
+	},
+}
+
+local FindFirstChild = Workspace.FindFirstChild
+local GetPlayers = Players.GetPlayers
+local GetDescendants = Workspace.GetDescendants
+local IsA = Workspace.IsA
+local FindFirstChildOfClass = Workspace.FindFirstChildOfClass
+local unpack = table.unpack or unpack
+
+local DistanceCheck = LPH_NO_VIRTUALIZE(function(Player, Distance)
+	if not Player then return false end
+	if Player.Character and FindFirstChild(Player.Character, "HumanoidRootPart") then
+		local Magnitude = (Camera.CFrame.Position - FindFirstChild(Player.Character, "HumanoidRootPart").Position).Magnitude
+		return Distance > Magnitude
+	end
+	return false
+end)
+
+local IsTeammate = LPH_NO_VIRTUALIZE(function(TargetPlayer)
+	if not TargetPlayer then return false end
+	local LocalCharacter = LocalPlayer.Character
+	local TargetCharacter = TargetPlayer.Character
+	if LocalCharacter and TargetCharacter then
+		local LocalMatch = LocalCharacter:GetAttribute("MatchId")
+		local TargetMatch = TargetCharacter:GetAttribute("MatchId")
+		if LocalMatch ~= nil or TargetMatch ~= nil then
+			local LocalTeam = LocalCharacter:GetAttribute("PvPTeam")
+			local TargetTeam = TargetCharacter:GetAttribute("PvPTeam")
+			return LocalMatch ~= nil and LocalMatch == TargetMatch and LocalTeam ~= nil and TargetTeam ~= nil and LocalTeam == TargetTeam
+		end
+	end
+	local LocalSide = LocalPlayer:GetAttribute("StageTeamSide")
+	local TargetSide = TargetPlayer:GetAttribute("StageTeamSide")
+	if typeof(LocalSide) == "number" and typeof(TargetSide) == "number" then
+		return LocalSide == TargetSide
+	end
+	if LocalPlayer.Neutral or TargetPlayer.Neutral then return false end
+	return LocalPlayer.Team ~= nil and TargetPlayer.Team == LocalPlayer.Team
+end)
+
+local GetAimScreenPosition = function()
+	local Viewport = Camera.ViewportSize
+	return Vector2.new(Viewport.X * 0.5, Viewport.Y * 0.5)
+end
+
+local library = { priority = {}, whitelist = {} }
+
+local GetClosestPlayerToMouseSilent = LPH_NO_VIRTUALIZE(function()
+	local ValidPlayers = {}
+	local Plrs = GetPlayers(Players)
+	local MouseLocation = GetAimScreenPosition()
+	for Index, Value in Plrs do
+		if Value == LocalPlayer then continue end
+		if Config.Silent.TeamCheck and IsTeammate(Value) then continue end
+		if table.find(library.whitelist, Value.Name) then continue end
+		if (Value.Character and FindFirstChild(Value.Character, "HumanoidRootPart") and FindFirstChild(Value.Character, "Humanoid") and FindFirstChild(Value.Character, "Humanoid").Health > 0) then
+			if FindFirstChildOfClass(Value.Character, "ForceField") then continue end
+			if Value.Character.Parent == nil then continue end
+			local TargetPart = FindFirstChild(Value.Character, "HumanoidRootPart")
+			local TargetPartPosition, OnScreen = Camera:WorldToViewportPoint(TargetPart.Position)
+			local Radius = Config.Silent.UseFieldOfView and Config.Silent.Radius or 9e9
+			local Magnitude = (Vector2.new(TargetPartPosition.X, TargetPartPosition.Y) - MouseLocation).Magnitude
+			if not DistanceCheck(Value, Config.Silent.MaxDistance) then continue end
+			if Radius > Magnitude and OnScreen and Value then
+				table.insert(ValidPlayers, { Player = Value, Distance = Magnitude })
+			end
+		end
+	end
+	table.sort(ValidPlayers, function(a, b) return a.Distance < b.Distance end)
+	if ValidPlayers[1] then return ValidPlayers[1].Player end
+	return nil
+end)
+
+local SilentTarget = nil
+local __namecall = nil
+
+local function UpdateTarget()
+	SilentTarget = GetClosestPlayerToMouseSilent()
+end
+
+pcall(function()
+	if Solara then return end
+	if type(hookmetamethod) ~= "function" or type(getnamecallmethod) ~= "function" or type(checkcaller) ~= "function" then return end
+	__namecall = hookmetamethod(Workspace, "__namecall", LPH_NO_VIRTUALIZE(function(...)
+		local Arguments = { ... }
+		local Method = getnamecallmethod()
+		if checkcaller() then return __namecall(...) end
+		if not SilentTarget then return __namecall(...) end
+		if not Config.Silent.Enabled then return __namecall(...) end
+		local CallScript = nil
+		pcall(function() CallScript = getcallingscript() end)
+		if Game_Name == "Town" then
+			if tostring(CallScript) ~= "GunScript" then return __namecall(...) end
+		end
+		if not (mathrandom(0, 100) <= Config.Silent.HitChance) then return __namecall(...) end
+		local RandomPart = Config.Silent.TargetPart[1] and Config.Silent.TargetPart[mathrandom(1, #Config.Silent.TargetPart)] or "Head"
+		if Method == "Raycast" and table.find(Config.Game.Ray_Systems, "Raycast") then
+			local RayOrigin, RayDirection = Arguments[2], Arguments[3]
+			if typeof(RayOrigin) ~= "Vector3" or typeof(RayDirection) ~= "Vector3" or RayDirection.Magnitude < 25 then return __namecall(...) end
+			if Config.Silent.Enabled and Config.Silent.Targetting then
+				local Target = SilentTarget
+				if Target and Target.Character and FindFirstChild(Target.Character, RandomPart) then
+					local TargetPart = FindFirstChild(Target.Character, RandomPart)
+					Arguments[3] = (TargetPart.Position - RayOrigin).Unit * 1000
+				end
+				if Config.Silent.WallBang and Target and Target.Character then
+					local FilterDescendantsInstances = {}
+					for Index, Value in pairs(GetDescendants(Target.Character)) do
+						if IsA(Value, "Part") or IsA(Value, "BasePart") or IsA(Value, "MeshPart") then
+							table.insert(FilterDescendantsInstances, Value)
+						end
+					end
+					local RaycastParams = RaycastParams.new()
+					RaycastParams.FilterType = Enum.RaycastFilterType.Include
+					RaycastParams.IgnoreWater = false
+					RaycastParams.RespectCanCollide = false
+					RaycastParams.FilterDescendantsInstances = FilterDescendantsInstances
+					Arguments[4] = RaycastParams
+				end
+				return __namecall(unpack(Arguments))
+			end
+		end
+		if string.find(string.lower(Method), "findpartonray") and (table.find(Config.Game.Ray_Systems, "FindPartOnRay") or table.find(Config.Game.Ray_Systems, "FindPartOnRayWithWhitelist")) then
+			local Ray = Arguments[2]
+			if typeof(Ray) ~= "Ray" or Ray.Direction.Magnitude < 25 then return __namecall(...) end
+			if Config.Silent.Enabled and Config.Silent.Targetting then
+				local Target = SilentTarget
+				if Target and Target.Character and FindFirstChild(Target.Character, RandomPart) then
+					local TargetPart = FindFirstChild(Target.Character, RandomPart)
+					Arguments[2] = Ray.new(Arguments[2].Origin, (TargetPart.Position - Arguments[2].Origin).Unit * 9e17)
+					if Config.Silent.WallBang then return TargetPart, TargetPart.Position, Vector3.new(0, 0, 0) end
+					return __namecall(unpack(Arguments))
+				end
+			end
+		end
+		return __namecall(...)
+	end))
+end)
+
+RunService:BindToRenderStep("SilentAimTarget", math.huge, function()
+	if not Camera then Camera = Workspace.CurrentCamera end
+	if Camera then pcall(UpdateTarget) end
+end)
+
+-- ============================================================================
+-- UI SETUP
+-- ============================================================================
+local PlayerGui = LocalPlayer:WaitForChild("PlayerGui")
+local Controls
+pcall(function()
+    local PlayerModule = require(LocalPlayer.PlayerScripts:WaitForChild("PlayerModule"))
+    Controls = PlayerModule:GetControls()
+end)
+
+local FlyConfig = {
+    Enabled = false, Speed = 150, Sensitivity = 0.008,
+    Yaw = 0, Pitch = 0, FollowSpeed = 100, Offset = CFrame.new(0, -1, 4)
+}
+local savedCameraType = Camera.CameraType
+local activeTouches = {}
+local GodModeEnabled = false
+local godModeConnection = nil
+local tpKillConnection = nil
+
+local ScreenGui = Instance.new("ScreenGui")
+ScreenGui.Name = "MainMenu"
+ScreenGui.ResetOnSpawn = false
+ScreenGui.IgnoreGuiInset = true
+ScreenGui.DisplayOrder = 999
+ScreenGui.Parent = PlayerGui
+
+-- ACCENT COLOR (White)
+local AccentColor = Color3.fromRGB(255, 255, 255)
+
+-- MAIN MENU FRAME
+local MainFrame = Instance.new("Frame")
+MainFrame.Size = UDim2.fromOffset(200, 195)
+MainFrame.Position = UDim2.new(0, 20, 0.5, -97)
+MainFrame.BackgroundColor3 = Color3.fromRGB(15, 15, 18)
+MainFrame.BorderSizePixel = 0
+MainFrame.Active = true
+MainFrame.ZIndex = 10
+MainFrame.Parent = ScreenGui
+Instance.new("UICorner", MainFrame).CornerRadius = UDim.new(0, 10)
+local MainStroke = Instance.new("UIStroke", MainFrame)
+MainStroke.Color = AccentColor
+MainStroke.Thickness = 1.5
+
+local TitleBar = Instance.new("Frame")
+TitleBar.Size = UDim2.new(1, 0, 0, 35)
+TitleBar.BackgroundColor3 = Color3.fromRGB(25, 25, 30)
+TitleBar.BorderSizePixel = 0
+TitleBar.ZIndex = 11
+TitleBar.Parent = MainFrame
+Instance.new("UICorner", TitleBar).CornerRadius = UDim.new(0, 10)
+
+local TitleText = Instance.new("TextLabel")
+TitleText.Size = UDim2.new(1, -70, 1, 0)
+TitleText.Position = UDim2.fromOffset(15, 0)
+TitleText.BackgroundTransparency = 1
+TitleText.Text = "MEMO"
+TitleText.TextColor3 = AccentColor
+TitleText.Font = Enum.Font.GothamBold
+TitleText.TextSize = 12
+TitleText.TextXAlignment = Enum.TextXAlignment.Left
+TitleText.ZIndex = 12
+TitleText.Parent = TitleBar
+
+-- MINIMIZE BUTTON
+local MinBtn = Instance.new("TextButton")
+MinBtn.Size = UDim2.fromOffset(25, 25)
+MinBtn.Position = UDim2.new(1, -35, 0.5, -12.5)
+MinBtn.BackgroundColor3 = Color3.fromRGB(50, 20, 20)
+MinBtn.Text = "-"
+MinBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+MinBtn.Font = Enum.Font.GothamBold
+MinBtn.TextSize = 16
+MinBtn.ZIndex = 12
+MinBtn.Parent = TitleBar
+Instance.new("UICorner", MinBtn).CornerRadius = UDim.new(0, 6)
+
+-- REOPEN PILL BUTTON (Vertical, No Icon)
+local ReopenBtn = Instance.new("TextButton")
+ReopenBtn.Size = UDim2.fromOffset(30, 90) -- Vertical pill
+ReopenBtn.Position = UDim2.new(0, 20, 0.5, -45)
+ReopenBtn.BackgroundColor3 = Color3.fromRGB(15, 15, 18)
+ReopenBtn.Text = "M\nE\nM\nO" -- Vertical text
+ReopenBtn.TextColor3 = AccentColor
+ReopenBtn.Font = Enum.Font.GothamBold
+ReopenBtn.TextSize = 12
+ReopenBtn.Visible = false
+ReopenBtn.ZIndex = 20
+ReopenBtn.Parent = ScreenGui
+Instance.new("UICorner", ReopenBtn).CornerRadius = UDim.new(1, 0) -- Pill shape
+local ReopenStroke = Instance.new("UIStroke", ReopenBtn)
+ReopenStroke.Color = AccentColor
+ReopenStroke.Thickness = 1.5
+
+-- HIDE/SHOW LOGIC
+local function HideMenu()
+    MainFrame.Visible = false
+    ReopenBtn.Visible = true
+end
+
+local function ShowMenu()
+    MainFrame.Visible = true
+    ReopenBtn.Visible = false
+end
+
+MinBtn.MouseButton1Click:Connect(HideMenu)
+ReopenBtn.MouseButton1Click:Connect(ShowMenu)
+
+-- BUTTONS
+local FlyBtn = Instance.new("TextButton")
+FlyBtn.Size = UDim2.new(1, -30, 0, 30)
+FlyBtn.Position = UDim2.fromOffset(15, 45)
+FlyBtn.BackgroundColor3 = Color3.fromRGB(50, 20, 20)
+FlyBtn.Text = "TP FLY: OFF"
+FlyBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+FlyBtn.Font = Enum.Font.GothamBold
+FlyBtn.TextSize = 12
+FlyBtn.ZIndex = 11
+FlyBtn.Parent = MainFrame
+Instance.new("UICorner", FlyBtn).CornerRadius = UDim.new(0, 6)
+
+local SABtn = Instance.new("TextButton")
+SABtn.Size = UDim2.new(1, -30, 0, 30)
+SABtn.Position = UDim2.fromOffset(15, 80)
+SABtn.BackgroundColor3 = Color3.fromRGB(50, 20, 20)
+SABtn.Text = "SILENT AIM: OFF"
+SABtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+SABtn.Font = Enum.Font.GothamBold
+SABtn.TextSize = 12
+SABtn.ZIndex = 11
+SABtn.Parent = MainFrame
+Instance.new("UICorner", SABtn).CornerRadius = UDim.new(0, 6)
+
+local GodBtn = Instance.new("TextButton")
+GodBtn.Size = UDim2.new(1, -30, 0, 30)
+GodBtn.Position = UDim2.fromOffset(15, 115)
+GodBtn.BackgroundColor3 = Color3.fromRGB(50, 20, 20)
+GodBtn.Text = "GODMODE: OFF"
+GodBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+GodBtn.Font = Enum.Font.GothamBold
+GodBtn.TextSize = 12
+GodBtn.ZIndex = 11
+GodBtn.Parent = MainFrame
+Instance.new("UICorner", GodBtn).CornerRadius = UDim.new(0, 6)
+
+local TPBtn = Instance.new("TextButton")
+TPBtn.Size = UDim2.new(1, -30, 0, 30)
+TPBtn.Position = UDim2.fromOffset(15, 150)
+TPBtn.BackgroundColor3 = Color3.fromRGB(25, 80, 120)
+TPBtn.Text = "TP TO CLOSEST [G]"
+TPBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+TPBtn.Font = Enum.Font.GothamBold
+TPBtn.TextSize = 12
+TPBtn.ZIndex = 11
+TPBtn.Parent = MainFrame
+Instance.new("UICorner", TPBtn).CornerRadius = UDim.new(0, 6)
+
+-- ============================================================================
+-- INSTANT TELEPORT TO PLAYER LOGIC (FIXED AUTO SHOW ON KILL)
+-- ============================================================================
+local TpToPlayer = {
+    Enabled = true,
+    ClosestKey = Enum.KeyCode.G,
+    BehindOffset = 4,
+    HeightOffset = 3,
+    GroundSnapDistance = 50,
+}
+
+local function GetLocalRoot()
+    local character = LocalPlayer.Character
+    if not character or character.Parent == nil then return nil, nil end
+    local humanoid = character:FindFirstChildOfClass("Humanoid")
+    local root = character:FindFirstChild("HumanoidRootPart")
+    if not humanoid or not root or humanoid.Health <= 0 then return nil, nil end
+    return character, root
+end
+
+local function IsValidTarget(player)
+    if not player or player == LocalPlayer then return false end
+    local character = player.Character
+    if not character or character.Parent == nil then return false end
+    local humanoid = character:FindFirstChildOfClass("Humanoid")
+    local root = character:FindFirstChild("HumanoidRootPart")
+    return humanoid ~= nil and root ~= nil and humanoid.Health > 0
+end
+
+local function ResolveLandingCFrame(targetRoot)
+    local backward = targetRoot.CFrame.LookVector * -TpToPlayer.BehindOffset
+    local position = targetRoot.Position + backward + Vector3.new(0, TpToPlayer.HeightOffset, 0)
+    local character = LocalPlayer.Character
+    local params = RaycastParams.new()
+    params.FilterType = Enum.RaycastFilterType.Exclude
+    params.FilterDescendantsInstances = character and { character } or {}
+    local result = Workspace:Raycast(position, Vector3.new(0, -TpToPlayer.GroundSnapDistance, 0), params)
+    if result then
+        position = result.Position + Vector3.new(0, 3, 0)
+    end
+    return CFrame.new(position, targetRoot.Position)
+end
+
+local function MonitorTarget(targetPlayer)
+    if tpKillConnection then
+        pcall(function() tpKillConnection:Disconnect() end)
+        tpKillConnection = nil
+    end
+
+    local targetChar = targetPlayer.Character
+    local targetHum = targetChar and targetChar:FindFirstChildOfClass("Humanoid")
+    
+    if not targetHum then return end
+
+    tpKillConnection = targetHum.Died:Connect(function()
+        task.wait(0.5)
+        ShowMenu()
+        TPBtn.Text = "TARGET KILLED!"
+        task.delay(1, function()
+            if TPBtn then TPBtn.Text = "TP TO CLOSEST [G]" end
+        end)
+        if tpKillConnection then tpKillConnection:Disconnect() end
+    end)
+
+    task.spawn(function()
+        while MainFrame.Visible == false do
+            task.wait(0.5)
+            if not targetPlayer or not targetPlayer.Character or not targetPlayer.Character:FindFirstChild("Humanoid") or targetPlayer.Character.Humanoid.Health <= 0 then
+                                if MainFrame.Visible == false then
+                    ShowMenu()
+                    if tpKillConnection then tpKillConnection:Disconnect() end
+                end
+                break
+            end
+        end
+    end)
+end
+
+function TpToPlayer.TeleportTo(player)
+    if not TpToPlayer.Enabled or not IsValidTarget(player) then return false end
+    local character, root = GetLocalRoot()
+    if not character then return false end
+    local ok = pcall(function()
+        local landing = ResolveLandingCFrame(player.Character.HumanoidRootPart)
+        character:PivotTo(landing)
+        root.AssemblyLinearVelocity = Vector3.zero
+    end)
+    
+    if ok then
+        HideMenu()
+        MonitorTarget(player)
+    end
+    
+    return ok
+end
+
+function TpToPlayer.GetClosestValidTarget()
+    local _, localRoot = GetLocalRoot()
+    if not localRoot then return nil end
+    local closest, closestDistance = nil, math.huge
+    for _, player in Players:GetPlayers() do
+        if player == LocalPlayer then continue end
+        if IsTeammate(player) then continue end
+        if not IsValidTarget(player) then continue end
+        local distance = (player.Character.HumanoidRootPart.Position - localRoot.Position).Magnitude
+        if distance < closestDistance then
+            closest, closestDistance = player, distance
+        end
+    end
+    return closest
+end
+
+UserInputService.InputBegan:Connect(function(input, gameProcessed)
+    if gameProcessed then return end
+    if input.KeyCode == TpToPlayer.ClosestKey then
+        local target = TpToPlayer.GetClosestValidTarget()
+        if target then
+            TpToPlayer.TeleportTo(target)
+        end
+    end
+end)
+
+TPBtn.MouseButton1Click:Connect(function()
+    local target = TpToPlayer.GetClosestValidTarget()
+    if target then
+        TpToPlayer.TeleportTo(target)
+    else
+        TPBtn.Text = "NO ENEMY FOUND"
+        task.delay(1, function()
+            if TPBtn then TPBtn.Text = "TP TO CLOSEST [G]" end
+        end)
+    end
+end)
+-- ============================================================================
+-- FLY LOGIC
+-- ============================================================================
+local function SetCharacterVisibility(isVisible)
+    local char = LocalPlayer.Character
+    if not char then return end
+    for _, part in ipairs(char:GetDescendants()) do
+        if part:IsA("BasePart") then
+            part.LocalTransparencyModifier = isVisible and 0 or 1
+        end
+    end
+end
+
+local function UpdateFlyState()
+    local char = LocalPlayer.Character
+    local hum = char and char:FindFirstChildOfClass("Humanoid")
+    local hrp = char and char:FindFirstChild("HumanoidRootPart")
+
+    if FlyConfig.Enabled then
+        FlyBtn.Text = "TP FLY: ON"
+        FlyBtn.BackgroundColor3 = Color3.fromRGB(20, 80, 40)
+        savedCameraType = Camera.CameraType
+        Camera.CameraType = Enum.CameraType.Scriptable
+        
+        local look = Camera.CFrame.LookVector
+        FlyConfig.Pitch = math.asin(math.clamp(look.Y, -1, 1))
+        FlyConfig.Yaw = math.atan2(-look.X, -look.Z)
+        
+        if hum then
+            hum.PlatformStand = true
+            hum.WalkSpeed = 0
+            hum.JumpPower = 0
+            hum:ChangeState(Enum.HumanoidStateType.Physics) 
+        end
+        if hrp then 
+            hrp.CanCollide = false 
+            hrp.CFrame = Camera.CFrame * FlyConfig.Offset
+            hrp.AssemblyLinearVelocity = Vector3.zero
+        end
+        SetCharacterVisibility(false)
+    else
+        FlyBtn.Text = "TP FLY: OFF"
+        FlyBtn.BackgroundColor3 = Color3.fromRGB(50, 20, 20)
+        Camera.CameraType = savedCameraType
+        
+        if hum then
+            hum.PlatformStand = false
+            hum.WalkSpeed = 16
+            hum.JumpPower = 50
+            hum:ChangeState(Enum.HumanoidStateType.GettingUp)
+        end
+        if hrp then hrp.CanCollide = true end
+        SetCharacterVisibility(true)
+    end
+end
+
+FlyBtn.MouseButton1Click:Connect(function()
+    FlyConfig.Enabled = not FlyConfig.Enabled
+    UpdateFlyState()
+end)
+
+SABtn.MouseButton1Click:Connect(function()
+    Config.Silent.Enabled = not Config.Silent.Enabled
+    Config.Silent.Targetting = Config.Silent.Enabled
+    SABtn.Text = Config.Silent.Enabled and "SILENT AIM: ON" or "SILENT AIM: OFF"
+    SABtn.BackgroundColor3 = Config.Silent.Enabled and Color3.fromRGB(20, 80, 40) or Color3.fromRGB(50, 20, 20)
+end)
+
+-- ============================================================================
+-- GODMODE LOGIC
+-- ============================================================================
+GodBtn.MouseButton1Click:Connect(function()
+    GodModeEnabled = not GodModeEnabled
+    GodBtn.Text = GodModeEnabled and "GODMODE: ON" or "GODMODE: OFF"
+    GodBtn.BackgroundColor3 = GodModeEnabled and Color3.fromRGB(20, 80, 40) or Color3.fromRGB(50, 20, 20)
+    
+    if GodModeEnabled then
+        if not godModeConnection then
+            godModeConnection = RunService.Heartbeat:Connect(function()
+                if not GodModeEnabled then return end
+                local char = LocalPlayer.Character
+                local hrp = char and char:FindFirstChild("HumanoidRootPart")
+                local hum = char and char:FindFirstChildOfClass("Humanoid")
+                
+                if hrp and hum then
+                    hum.Health = hum.MaxHealth
+                    local old = hrp.Velocity
+                    hrp.Velocity = Vector3.new(0, -16384, 0)
+                    RunService.RenderStepped:Wait()
+                    if hrp and hrp.Parent then
+                        hrp.Velocity = old
+                    end
+                end
+            end)
+        end
+    else
+        if godModeConnection then
+            godModeConnection:Disconnect()
+            godModeConnection = nil
+        end
+    end
+end)
+
+-- ============================================================================
+-- TOUCH CAMERA SWIPE
+-- ============================================================================
+local function isTouchingUI(touch)
+    local pos = touch.Position
+    local function checkGui(parent)
+        local ok, objects = pcall(function() return parent:GetGuiObjectsAtPosition(pos.X, pos.Y) end)
+        if ok and objects then
+            for _, obj in ipairs(objects) do
+                if obj:IsA("GuiButton") or (obj:IsA("GuiObject") and obj.Active) then
+                    return true
+                end
+            end
+        end
+        return false
+    end
+    if checkGui(PlayerGui) then return true end
+    local core = game:GetService("CoreGui")
+    if checkGui(core) then return true end
+    return false
+end
+
+UserInputService.TouchStarted:Connect(function(touch, gameProcessed)
+    if gameProcessed or not FlyConfig.Enabled then return end
+    if touch.Position.X > Camera.ViewportSize.X / 2 then
+        if not isTouchingUI(touch) then
+            activeTouches[touch] = touch.Position
+        end
+    end
+end)
+
+UserInputService.TouchMoved:Connect(function(touch, gameProcessed)
+    if not FlyConfig.Enabled or not activeTouches[touch] then return end
+    local delta = touch.Position - activeTouches[touch]
+    FlyConfig.Yaw = FlyConfig.Yaw - delta.X * FlyConfig.Sensitivity
+    FlyConfig.Pitch = math.clamp(FlyConfig.Pitch - delta.Y * FlyConfig.Sensitivity, math.rad(-89), math.rad(89))
+    activeTouches[touch] = touch.Position
+end)
+
+UserInputService.TouchEnded:Connect(function(touch)
+    activeTouches[touch] = nil
+end)
+
+-- ============================================================================
+-- DRAGGABLE MENU (Main Frame & Reopen Button)
+-- ============================================================================
+local dragging, dragStart, startPos
+TitleBar.InputBegan:Connect(function(input)
+    if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+        dragging = true
+        dragStart = input.Position
+        startPos = MainFrame.Position
+    end
+end)
+UserInputService.InputChanged:Connect(function(input)
+    if dragging and (input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch) then
+        local delta = input.Position - dragStart
+        MainFrame.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+    end
+end)
+UserInputService.InputEnded:Connect(function(input)
+    if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+        dragging = false
+    end
+end)
+
+local draggingReopen, dragStartReopen, startPosReopen
+ReopenBtn.InputBegan:Connect(function(input)
+    if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+        draggingReopen = true
+        dragStartReopen = input.Position
+        startPosReopen = ReopenBtn.Position
+    end
+end)
+UserInputService.InputChanged:Connect(function(input)
+    if draggingReopen and (input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch) then
+        local delta = input.Position - dragStartReopen
+        ReopenBtn.Position = UDim2.new(startPosReopen.X.Scale, startPosReopen.X.Offset + delta.X, startPosReopen.Y.Scale, startPosReopen.Y.Offset + delta.Y)
+    end
+end)
+UserInputService.InputEnded:Connect(function(input)
+    if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+        draggingReopen = false
+    end
+end)
+
+-- Fly Render Loop
+RunService.RenderStepped:Connect(function(dt)
+    if not FlyConfig.Enabled or not Camera then return end
+    
+    local char = LocalPlayer.Character
+    local hrp = char and char:FindFirstChild("HumanoidRootPart")
+    if not hrp then return end
+
+    if char and not hrp:GetAttribute("GhostCheck") then
+        hrp:SetAttribute("GhostCheck", true)
+        SetCharacterVisibility(false)
+    end
+
+    local moveVector = Vector3.zero
+    if Controls then moveVector = Controls:GetMoveVector() end
+    
+    local orientation = CFrame.new(Camera.CFrame.Position) * CFrame.fromOrientation(FlyConfig.Pitch, FlyConfig.Yaw, 0)
+    
+    if moveVector.Magnitude > 0.1 then
+        local moveDir = (orientation.LookVector * -moveVector.Z) + (orientation.RightVector * moveVector.X)
+        if moveDir.Magnitude > 0 then
+            moveDir = moveDir.Unit
+            orientation = orientation + (moveDir * FlyConfig.Speed * dt)
+        end
+    end
+    
+    Camera.CFrame = orientation
+    
+    local targetPos = (Camera.CFrame * FlyConfig.Offset).Position
+    local distance = (targetPos - hrp.Position)
+    
+    if distance.Magnitude > 0.1 then
+        hrp.AssemblyLinearVelocity = distance * FlyConfig.FollowSpeed
+    else
+        hrp.AssemblyLinearVelocity = Vector3.zero
+    end
+end)
+
+-- Auto-cleanup
+LocalPlayer.CharacterAdded:Connect(function()
+    if FlyConfig.Enabled then
+        FlyConfig.Enabled = false
+        UpdateFlyState()
+    end
+end)
+
+Workspace:GetPropertyChangedSignal("CurrentCamera"):Connect(function()
+    if Workspace.CurrentCamera then
+        Camera = Workspace.CurrentCamera
+        if FlyConfig.Enabled then
+            FlyConfig.Enabled = false
+            UpdateFlyState()
+        end
+    end
+end)
+
+print("[MEMO] Loaded. Tanginamo.")
+        
