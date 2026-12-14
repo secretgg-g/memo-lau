@@ -392,7 +392,7 @@ local FlyBtn = Instance.new("TextButton")
 FlyBtn.Size = UDim2.new(1, -30, 0, 30)
 FlyBtn.Position = UDim2.fromOffset(15, 45)
 FlyBtn.BackgroundColor3 = Color3.fromRGB(50, 20, 20)
-FlyBtn.Text = "TP FLY: OFF"
+FlyBtn.Text = "FREE CAM: OFF"
 FlyBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
 FlyBtn.Font = Enum.Font.GothamBold
 FlyBtn.TextSize = 12
@@ -571,7 +571,7 @@ TPBtn.MouseButton1Click:Connect(function()
 end)
 
 -- ============================================================================
--- FLY LOGIC
+-- FREE CAM LOGIC (Formerly TP FLY)
 -- ============================================================================
 local function SetCharacterVisibility(isVisible)
     local char = LocalPlayer.Character
@@ -589,7 +589,7 @@ local function UpdateFlyState()
     local hrp = char and char:FindFirstChild("HumanoidRootPart")
 
     if FlyConfig.Enabled then
-        FlyBtn.Text = "TP FLY: ON"
+        FlyBtn.Text = "FREE CAM: ON"
         FlyBtn.BackgroundColor3 = Color3.fromRGB(20, 80, 40)
         savedCameraType = Camera.CameraType
         Camera.CameraType = Enum.CameraType.Scriptable
@@ -611,7 +611,7 @@ local function UpdateFlyState()
         end
         SetCharacterVisibility(false)
     else
-        FlyBtn.Text = "TP FLY: OFF"
+        FlyBtn.Text = "FREE CAM: OFF"
         FlyBtn.BackgroundColor3 = Color3.fromRGB(50, 20, 20)
         Camera.CameraType = savedCameraType
         
@@ -630,6 +630,7 @@ FlyBtn.MouseButton1Click:Connect(function()
     FlyConfig.Enabled = not FlyConfig.Enabled
     UpdateFlyState()
 end)
+
 -- ============================================================================
 -- GODMODE LOGIC
 -- ============================================================================
